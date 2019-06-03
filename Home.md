@@ -46,3 +46,12 @@
   - [x] [可以对 map 的元素取地址吗](https://github.com/qcrao/Go-Questions/blob/master/map/%E5%8F%AF%E4%BB%A5%E5%AF%B9%20map%20%E7%9A%84%E5%85%83%E7%B4%A0%E5%8F%96%E5%9C%B0%E5%9D%80%E5%90%97.md)
   - [x] [如何比较两个 map 相等](https://github.com/qcrao/Go-Questions/blob/master/map/%E5%A6%82%E4%BD%95%E6%AF%94%E8%BE%83%E4%B8%A4%E4%B8%AA%20map%20%E7%9B%B8%E7%AD%89.md)
   - [x] [map 是线程安全的吗](https://github.com/qcrao/Go-Questions/blob/master/map/map%20%E6%98%AF%E7%BA%BF%E7%A8%8B%E5%AE%89%E5%85%A8%E7%9A%84%E5%90%97.md)
+
+
+
+# [关键字](https://github.com/qcrao/Go-Questions/tree/master/%E5%85%B3%E9%94%AE%E5%AD%97)
+## [unsafe](https://github.com/qcrao/Go-Questions/tree/master/%E5%85%B3%E9%94%AE%E5%AD%97/unsafe)
+  - [x] [Go指针和unsafe.Pointer有什么区别](https://github.com/qcrao/Go-Questions/blob/master/%E5%85%B3%E9%94%AE%E5%AD%97/unsafe/Go%E6%8C%87%E9%92%88%E5%92%8Cunsafe.Pointer%E6%9C%89%E4%BB%80%E4%B9%88%E5%8C%BA%E5%88%AB.md)
+  - [x] [如何利用unsafe获取slice/map的长度](https://github.com/qcrao/Go-Questions/blob/master/%E5%85%B3%E9%94%AE%E5%AD%97/unsafe/%E5%A6%82%E4%BD%95%E5%88%A9%E7%94%A8unsafe%E8%8E%B7%E5%8F%96slice:map%E7%9A%84%E9%95%BF%E5%BA%A6.md)
+  - [x] [如何利用unsafe包修改私有成员](https://github.com/qcrao/Go-Questions/blob/master/%E5%85%B3%E9%94%AE%E5%AD%97/unsafe/%E5%A6%82%E4%BD%95%E5%88%A9%E7%94%A8unsafe%E5%8C%85%E4%BF%AE%E6%94%B9%E7%A7%81%E6%9C%89%E6%88%90%E5%91%98.md)
+  - [x] [如何实现字符串和byte切片的零拷贝转换](https://github.com/qcrao/Go-Questions/blob/master/%E5%85%B3%E9%94%AE%E5%AD%97/unsafe/%E5%A6%82%E4%BD%95%E5%AE%9E%E7%8E%B0%E5%AD%97%E7%AC%A6%E4%B8%B2%E5%92%8Cbyte%E5%88%87%E7%89%87%E7%9A%84%E9%9B%B6%E6%8B%B7%E8%B4%9D%E8%BD%AC%E6%8D%A2.md)
